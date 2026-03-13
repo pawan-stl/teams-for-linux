@@ -145,7 +145,7 @@ function extractYargConfig(configObject, appVersion) {
         type: "number",
       },
       appTitle: {
-        default: "Microsoft Teams",
+        default: "Pawan's Teams",
         describe: "A text to be suffixed with page title",
         type: "string",
       },

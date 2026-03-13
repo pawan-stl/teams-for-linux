@@ -1,7 +1,7 @@
 const { shell } = require("electron");
 
 exports = module.exports = (Menus) => ({
-  label: "Teams for Linux",
+  label: "Pawan's Teams",
   submenu: [
     {
       label: "Open",
@@ -193,7 +193,7 @@ function getHelpMenu(Menus) {
     label: "Help",
     submenu: [
       {
-        label: "Teams for Linux Documentation",
+        label: "Pawan's Teams Documentation",
         click: () => Menus.showDocumentation(),
       },
       {
@@ -212,7 +212,7 @@ function getHelpMenu(Menus) {
           ),
       },
       {
-        label: "Microsoft Teams Support",
+        label: "Pawan's Teams Support",
         click: () =>
           shell.openExternal(
             "https://answers.microsoft.com/en-us/msteams/forum"

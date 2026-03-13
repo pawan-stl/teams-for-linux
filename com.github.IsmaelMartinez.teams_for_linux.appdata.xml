@@ -3,11 +3,11 @@
   <id>com.github.IsmaelMartinez.teams_for_linux</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0</project_license>
-  <name>Portal for Teams</name>
-  <summary>Unofficial Microsoft Teams client for Linux</summary>
+  <name>Pawan's Teams</name>
+  <summary>Unofficial Pawan's Teams client for Linux</summary>
   <description>
-    <p>Experience seamless integration with the Microsoft Teams Web App in a standalone Electron application.</p>
-    <p>This application is an unofficial client for Microsoft Teams.</p>
+    <p>Experience seamless integration with the Pawan's Teams Web App in a standalone Electron application.</p>
+    <p>This application is an unofficial client for Pawan's Teams.</p>
   </description>
   <url type="homepage">https://github.com/IsmaelMartinez/teams-for-linux</url>
   <url type="help">https://github.com/IsmaelMartinez/teams-for-linux/blob/main/KNOWN_ISSUES.md</url>

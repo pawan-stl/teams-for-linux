@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Teams for Linux - Screen Share Preview</title>
+    <title>Pawan's Teams - Screen Share Preview</title>
     <style>
         body {
             font-family: sans-serif;
@@ -53,7 +53,7 @@
 
                     if (isActive) {
                         statusOverlay.textContent = 'Screen Share Active';
-                        document.title = 'Teams for Linux - Screen is being shared';
+                        document.title = "Pawan's Teams - Screen is being shared";
 
                         const sourceId = await globalThis.electronAPI.getScreenShareStream();
                         const screenSize = await globalThis.electronAPI.getScreenShareScreen();
@@ -127,7 +127,7 @@
                         }
                     } else {
                         statusOverlay.textContent = 'Screen Share Inactive';
-                        document.title = 'Teams for Linux - Nothing is being shared';
+                        document.title = "Pawan's Teams - Nothing is being shared";
                         videoElement.srcObject = null;
                         videoElement.style.display = 'none';
                     }

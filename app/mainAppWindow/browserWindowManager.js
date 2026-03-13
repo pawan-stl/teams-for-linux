@@ -80,7 +80,7 @@ class BrowserWindowManager {
 
   createNewBrowserWindow(windowState) {
     return new BrowserWindow({
-      title: "Teams for Linux",
+      title: "Pawan's Teams",
       x: windowState.x,
       y: windowState.y,
 

@@ -2,11 +2,11 @@
   "name": "teams-for-linux",
   "version": "2.7.10",
   "main": "app/index.js",
-  "description": "Unofficial client for Microsoft Teams for Linux",
+  "description": "Unofficial client for Pawan's Teams for Linux",
   "homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
   "keywords": [
     "Teams",
-    "Microsoft Teams"
+    "Pawan's Teams"
   ],
   "repository": {
     "type": "git",
@@ -91,15 +91,15 @@
       "category": "Chat;Network;Office",
       "packageCategory": "net",
       "executableName": "teams-for-linux",
-      "synopsis": "Teams for Linux",
-      "description": "Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
+      "synopsis": "Pawan's Teams",
+      "description": "Unofficial Pawan's Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
       "executableArgs": [
         "--ozone-platform=x11"
       ],
       "desktop": {
         "entry": {
-          "Name": "Teams for Linux",
-          "Comment": "Unofficial client for Microsoft Teams for Linux"
+          "Name": "Pawan's Teams",
+          "Comment": "Unofficial client for Pawan's Teams for Linux"
         }
       },
       "target": [
@@ -133,7 +133,7 @@
       ]
     },
     "snap": {
-      "summary": "Teams for Linux",
+      "summary": "Pawan's Teams",
       "confinement": "strict",
       "grade": "stable",
       "base": "core22",
